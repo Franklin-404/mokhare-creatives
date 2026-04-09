@@ -1,0 +1,7 @@
+<svg width="180" height="50" viewBox="0 0 180 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Monogram + Wordmark Lockup -->
+  <rect width="40" height="40" rx="8" fill="hsl(156 100% 32%)" />
+  <text x="20" y="28" font-family="Inter, sans-serif" font-size="20" font-weight="700" fill="white" text-anchor="middle">M</text>
+  <text x="55" y="22" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="currentColor">Mokhare Creatives</text>
+  <text x="55" y="38" font-family="Inter, sans-serif" font-size="10" font-weight="500" fill="currentColor" opacity="0.7">Marketing</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circular Badge Logo -->
+  <circle cx="30" cy="30" r="28" fill="hsl(156 100% 32%)" stroke="hsl(156 100% 24%)" stroke-width="2"/>
+  <text x="30" y="25" font-family="Inter, sans-serif" font-size="20" font-weight="700" fill="white" text-anchor="middle">M</text>
+  <text x="30" y="40" font-family="Inter, sans-serif" font-size="8" font-weight="500" fill="white" text-anchor="middle" opacity="0.9">GROUP</text>
+</svg>
